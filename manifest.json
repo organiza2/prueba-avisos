@@ -1,0 +1,11 @@
+{
+  "id": "/prueba-avisos/",
+  "name": "Prueba de avisos",
+  "short_name": "Prueba avisos",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F3EE",
+  "theme_color": "#1D9E75",
+  "icons": [{ "src": "./icono.png", "sizes": "180x180", "type": "image/png" }]
+}
